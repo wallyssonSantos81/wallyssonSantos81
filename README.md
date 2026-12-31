@@ -1,6 +1,10 @@
 ## Olá! Eu sou Wallisson Santos 👋
 
-**Desenvolvedor back-end júnior** em Recife - PE, com foco em **Python** e **Java (Spring Boot)**. Minha graduação é em **Redes de Computadores** e venho construindo projetos de estudo em automação, análise de dados e APIs REST, sempre documentando o que aprendo em cada repositório.
+**Desenvolvedor back-end júnior** em Recife - PE, com foco em **Python** e **Java (Spring Boot)**, em **transição de carreira** para a área de desenvolvimento de software.
+
+Minha base vem da tecnologia aplicada no mundo real: trabalho com **segurança eletrônica** (alarmes e CFTV) e sou graduado em **Redes de Computadores**. Essa vivência me deu o que levo para o código todos os dias — **diagnóstico e resolução de problemas**, raciocínio lógico, atenção a detalhes e responsabilidade com sistemas que precisam funcionar sem falhar.
+
+Venho construindo projetos de estudo em **automação, análise de dados e APIs REST**, sempre documentando o que aprendo em cada repositório — a prova prática dessa transição está nos projetos em destaque abaixo.
 
 Busco oportunidades como **Desenvolvedor Python Júnior**, **Desenvolvedor Java Júnior** ou **Assistente de Desenvolvimento**, em trabalho remoto.
 
@@ -31,7 +35,15 @@ Busco oportunidades como **Desenvolvedor Python Júnior**, **Desenvolvedor Java 
 
 </div>
 
+### 💪 Pontos fortes
+
+- **Resolução de problemas** — experiência prática diagnosticando falhas em sistemas reais, com método e calma.
+- **Base sólida em redes e infraestrutura** — graduação em Redes de Computadores, que facilita entender como as aplicações se comunicam.
+- **Automação com Python** — projeto publicado que automatiza coleta, cálculo de indicadores e relatório com pandas.
+- **Back-end com Java e Spring Boot** — APIs REST com modelo de domínio, banco de dados e boas práticas de organização.
+- **Aprendizado contínuo e documentado** — cada repositório tem README próprio explicando o que foi construído e o que aprendi.
+
 ### 📚 Atualmente
 
 - Aprofundando os estudos em **Python** (automação e análise de dados) e **Java com Spring Boot** (APIs REST).
-- Documentando cada projeto com README próprio, para mostrar o que foi construído e o que aprendi no caminho.
+- Em transição de carreira da segurança eletrônica para o desenvolvimento de software, com projetos publicados como portfólio.
