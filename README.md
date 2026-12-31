@@ -5,8 +5,8 @@
 Busco oportunidades como **Desenvolvedor Python Júnior**, **Desenvolvedor Java Júnior** ou **Assistente de Desenvolvimento**, em trabalho remoto.
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/wallysson23)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://+5581994995755)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://wallyssonsantos@yahoo.com.br)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5581994995755)
+[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wallyssonsantos@yahoo.com.br)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wallisson-santos-devjava)
 
 ![wallyssonSantos81 GitHub stats](https://github-readme-stats.vercel.app/api?username=wallyssonSantos81&show_icons=true&theme=dracula)
