@@ -9,8 +9,6 @@ Busco oportunidades como **Desenvolvedor Python Júnior**, **Desenvolvedor Java 
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wallyssonsantos@yahoo.com.br)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wallisson-santos-devjava)
 
-![wallyssonSantos81 GitHub stats](https://github-readme-stats.vercel.app/api?username=wallyssonSantos81&show_icons=true&theme=dracula)
-
 ### 🚀 Projetos em destaque
 
 - **[Primeiro Projeto Python — Automação e Análise de Dados](https://github.com/wallyssonSantos81/Primeiro-Projeto-Python-Automacao-An-lise-de-Dados)** — automação com PyAutoGUI que baixa a base de vendas, calcula os indicadores com pandas e monta o e-mail de relatório.
