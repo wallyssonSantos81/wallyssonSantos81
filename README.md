@@ -1,12 +1,25 @@
-## Olá! Eu sou Wallisson Santos  👋
+## Olá! Eu sou Wallisson Santos 👋
+
+**Desenvolvedor back-end júnior** em Recife - PE, com foco em **Python** e **Java (Spring Boot)**. Minha graduação é em **Redes de Computadores** e venho construindo projetos de estudo em automação, análise de dados e APIs REST, sempre documentando o que aprendo em cada repositório.
+
+Busco oportunidades como **Desenvolvedor Python Júnior**, **Desenvolvedor Java Júnior** ou **Assistente de Desenvolvimento**, em trabalho remoto.
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/wallysson23)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://+5581994995755)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://wallyssonsantos@yahoo.com.br)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wallisson-santos-devjava)
 
 ![wallyssonSantos81 GitHub stats](https://github-readme-stats.vercel.app/api?username=wallyssonSantos81&show_icons=true&theme=dracula)
 
-### Tecnologias que uso no meu dia.
+### 🚀 Projetos em destaque
+
+- **[Primeiro Projeto Python — Automação e Análise de Dados](https://github.com/wallyssonSantos81/Primeiro-Projeto-Python-Automacao-An-lise-de-Dados)** — automação com PyAutoGUI que baixa a base de vendas, calcula os indicadores com pandas e monta o e-mail de relatório.
+- **[dslist](https://github.com/wallyssonSantos81/dslist)** — API REST em Java com Spring Boot para listas de jogos, com modelo de domínio e consultas ao banco de dados.
+- **[claro-dev-week-2024](https://github.com/wallyssonSantos81/claro-dev-week-2024)** — API RESTful em Java criada durante a Claro Dev Week.
+- **[dsdeliver](https://github.com/wallyssonSantos81/dsdeliver)** — projeto Java com revisão de orientação a objetos e SQL.
+- **[desafio-componentes-injecao-de-dependencia](https://github.com/wallyssonSantos81/desafio-componentes-injecao-de-dependencia)** — desafio DevSuperior de componentes e injeção de dependência com Spring.
+
+### 🛠️ Tecnologias que uso no meu dia
 
 <div style="display: inline_blog"><br/>
     <img align="center" alt="java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
@@ -19,3 +32,8 @@
     <img align="center" alt="visual" src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white" />
 
 </div>
+
+### 📚 Atualmente
+
+- Aprofundando os estudos em **Python** (automação e análise de dados) e **Java com Spring Boot** (APIs REST).
+- Documentando cada projeto com README próprio, para mostrar o que foi construído e o que aprendi no caminho.
