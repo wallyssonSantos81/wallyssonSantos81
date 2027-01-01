@@ -6,7 +6,7 @@ Minha base vem da tecnologia aplicada no mundo real: trabalho com **segurança e
 
 Venho construindo projetos de estudo em **automação, análise de dados e APIs REST**, sempre documentando o que aprendo em cada repositório — a prova prática dessa transição está nos projetos em destaque abaixo.
 
-Busco oportunidades como **Desenvolvedor Python Júnior**, **Desenvolvedor Java Júnior** ou **Assistente de Desenvolvimento**, em trabalho remoto.
+Busco oportunidades como **Desenvolvedor Python Júnior**, **Desenvolvedor Java Júnior** ou **Assistente de Desenvolvimento** — presencial ou híbrido em Recife e região metropolitana, ou remoto em qualquer lugar do Brasil ou do mundo (inglês básico/técnico).
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/wallysson23)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5581994995755)
